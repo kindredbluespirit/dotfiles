@@ -1,5 +1,5 @@
 export IDENTITY=kindredbluespirit # nothing to do with $USER or $USERNAME
-export DOMAIN=homothereum.org
+export DOMAIN=h9m.org
 
 ## taken from startlxqt ###########################################################
 
